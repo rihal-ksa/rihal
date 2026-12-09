@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>السياسات | رحال</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<header class="navbar"><div class="container"><a href="index.html" class="logo">رحال</a><button class="menu-toggle" aria-label="القائمة">☰</button>
+<ul class="nav-links"><li><a href="index.html">الرئيسية</a></li><li><a href="trips.html">الرحلات</a></li><li><a href="about.html">من نحن</a></li><li><a href="faq.html">الأسئلة الشائعة</a></li><li><a href="contact.html">تواصل معنا</a></li><li><a href="policies.html" class="active">السياسات</a></li></ul>
+<div class="nav-actions"><a href="#" class="btn ghost" data-auth="login">تسجيل الدخول</a><a href="#" class="btn" data-auth="register">إنشاء حساب</a><a href="checkout.html" class="btn ghost cart-btn">السلة<span class="cart-count">0</span></a></div></div></header>
+<div class="trust"><div class="container"><span>السجل التجاري: 0000000000 (افتراضي)</span><span>الرقم الضريبي: 300000000000003 (افتراضي)</span><span>ترخيص وزارة السياحة: غير حقيقي، للمشروع التعليمي</span><span>موثق في المركز السعودي للأعمال (افتراضي)</span></div></div>
+<main><section><div class="container"><h1 class="section-title">السياسات</h1>
+<div class="card" id="privacy"><h2>سياسة الخصوصية</h2><p>نجمع الاسم والبريد الإلكتروني وبيانات الحجز فقط لتنفيذ الخدمة. لا نبيع بياناتك ولا نشاركها إلا مع مزود الرحلة الذي تحجز معه. لك حق الاطلاع على بياناتك وتصحيحها وطلب حذفها وفق نظام حماية البيانات الشخصية. لا نحفظ بيانات البطاقات، والدفع الحقيقي يتم عبر بوابة دفع مرخصة.</p></div>
+<div class="card" id="refund" style="margin-top:1rem"><h2>الاستبدال والاسترجاع</h2><p>(نص تعليمي، عدلوه حسب مشروعكم) يحق للعميل إلغاء الحجز واسترداد المبلغ كاملاً قبل 7 أيام من الرحلة، ونصفه قبل 3 أيام، ولا استرداد بعدها. يعاد المبلغ بنفس وسيلة الدفع خلال 14 يوماً. إذا ألغينا نحن الرحلة يسترد العميل كامل المبلغ.</p></div>
+<div class="card" id="terms" style="margin-top:1rem"><h2>الشروط والأحكام</h2><p>بإتمام الحجز توافق على بيانات العقد الإلكتروني: وصف الرحلة، السعر شاملاً الضريبة، طريقة الدفع، موعد التنفيذ، وسياسة الإلغاء. المنصة وسيط بين العميل ومزود الرحلة.</p></div>
+<div class="card" id="complaints" style="margin-top:1rem"><h2>معالجة الشكاوى</h2><p>أرسل شكواك من صفحة تواصل معنا، نؤكد الاستلام خلال يومين عمل ونرد خلال 3 أيام عمل. وتبقى لك حرية التواصل مع وزارة التجارة.</p></div></div></section></main>
+<footer class="footer"><div class="container">
+<div><h3>رحال</h3><p>منصة لحجز الرحلات السياحية داخل المملكة العربية السعودية.</p></div>
+<div><h3>روابط</h3><a href="trips.html">الرحلات</a><a href="faq.html">الأسئلة الشائعة</a><a href="contact.html">تواصل معنا</a></div>
+<div><h3>السياسات</h3><a href="policies.html#privacy">سياسة الخصوصية</a><a href="policies.html#refund">الاستبدال والاسترجاع</a><a href="policies.html#terms">الشروط والأحكام</a><a href="policies.html#complaints">معالجة الشكاوى</a></div>
+<div><h3>بيانات المتجر</h3><p>المملكة العربية السعودية، الرياض (عنوان افتراضي)<br>info@rihal.example<br>920000000 (افتراضي)</p></div>
+<div class="legal">© 2026 رحال. مشروع أكاديمي لمقرر الأعمال الإلكترونية: جميع الأسعار والبيانات والتراخيص افتراضية، ولا يتم أي دفع حقيقي. الأسعار قبل ضريبة القيمة المضافة (15%).</div></div></footer>
+<button class="btn bot-fab" id="botFab">مساعد رحال 💬</button>
+<div class="bot" id="bot"><header>مساعد رحال الذكي</header><div class="log" id="botLog"></div><form id="botForm"><input id="botIn" placeholder="اكتب سؤالك" aria-label="سؤالك"><button class="btn">إرسال</button></form></div>
+<div class="modal" id="authModal"><div class="box"><h2 id="authTitle">تسجيل الدخول</h2><form class="form" id="authForm">
+<div id="regOnly"><label for="uname">الاسم</label><input id="uname"></div>
+<label for="email">البريد الإلكتروني</label><input id="email" type="email" required><label for="pw">كلمة المرور (8 خانات على الأقل)</label><input id="pw" type="password" required>
+<p class="muted">محاكاة تعليمية: لا نحفظ كلمة المرور. في النظام الحقيقي تُشفّر في الخادم.</p>
+<div class="msg" id="authMsg"></div><p style="margin-top:1rem"><button class="btn" type="submit">متابعة</button> <button class="btn ghost" type="button" id="closeAuth" style="color:var(--deep);border-color:var(--deep)">إغلاق</button></p></form></div></div>
+<script src="js/main.js"></script></body></html>
