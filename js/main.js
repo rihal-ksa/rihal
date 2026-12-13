@@ -15,8 +15,8 @@ $('.menu-toggle')?.addEventListener('click',()=>$('.nav-links').classList.toggle
 let cat='all',q='';
 function renderTrips(){const g=$('#tripGrid');if(!g)return;const lim=+g.dataset.limit||99;
  const list=TRIPS.filter(t=>(cat==='all'||t.cat===cat)&&(t.name+t.city+t.desc).includes(q)).slice(0,lim);
- g.innerHTML=list.length?list.map(t=>`<article class="trip-card"><div class="img"></div><div class="body"><h3>${t.name}</h3><p class="muted">${t.city} · ${t.days} أيام · ${t.cat}</p><p>${t.desc}</p><p class="price">${fmt(t.price)} ر.س <span class="muted">للشخص (قبل الضريبة)</span></p><button class="btn" data-add="${t.id}">أضف للسلة</button></div></article>`).join(''):'<p>ما لقينا رحلات مطابقة. جرب كلمة ثانية أو اختر "الكل".</p>';}
-$$('.chip').forEach(c=>c.addEventListener('click',()=>{$$('.chip').forEach(x=>x.classList.remove('active'));c.classList.add('active');cat=c.dataset.cat;renderTrips()}));
+ g.innerHTML=list.length?list.map(t=>`<article class="trip-card"><div class="img"><img src="images/${t.id}.jpg" alt="${t.name}" onerror="this.remove()"></div><div class="body"><h3>${t.name}</h3><p class="muted">${t.city} · ${t.days} أيام · ${t.cat}</p><p>${t.desc}</p><p class="price">${fmt(t.price)} ر.س <span class="muted">للشخص (قبل الضريبة)</span></p><button class="btn" data-add="${t.id}">أضف للسلة</button></div></article>`).join(''):'<p>ما لقينا رحلات مطابقة. جرب كلمة ثانية أو اختر "الكل".</p>';}
+ $$('.chip').forEach(c=>c.addEventListener('click',()=>{$$('.chip').forEach(x=>x.classList.remove('active'));c.classList.add('active');cat=c.dataset.cat;renderTrips()}));
 $('#searchForm')?.addEventListener('submit',e=>{e.preventDefault();q=$('#searchBox').value.trim();renderTrips();$('#trips')?.scrollIntoView({behavior:'smooth'})});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-add]');if(!b)return;const cart=store.get('cart',[]);const it=cart.find(i=>i.id==b.dataset.add);it?it.n++:cart.push({id:+b.dataset.add,n:1,date:''});store.set('cart',cart);badge();b.textContent='تمت الإضافة ✓'});
 function badge(){const n=store.get('cart',[]).reduce((a,i)=>a+i.n,0);$$('.cart-count').forEach(x=>x.textContent=n)}

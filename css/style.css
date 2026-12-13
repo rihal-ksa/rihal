@@ -64,3 +64,5 @@ details{background:var(--white);border:1px solid #d5e2e2;border-radius:10px;padd
 .bot form{display:flex;gap:.4rem;padding:.6rem;border-top:1px solid #e3ecec}.bot input{flex:1;padding:.5rem;border:1px solid #c9d6d6;border-radius:10px;font:inherit}
 .footer{text-align:start}.footer .container{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem}.footer h3{color:var(--gold);font-size:1.1rem}.footer a{display:block;opacity:.9}.footer .legal{grid-column:1/-1;border-top:1px solid #ffffff33;padding-top:1rem;font-size:.85rem;opacity:.85}
 @media(max-width:800px){.cart-row{grid-template-columns:1fr 1fr}}
+.trip-card .img img{width:100%;height:100%;object-fit:cover;display:block}
+.footer .biz{margin-bottom:.6rem;font-weight:700;opacity:1}

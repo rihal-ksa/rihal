@@ -3,10 +3,10 @@
 <title>السلة والدفع | رحال</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css"></head><body>
-<header class="navbar"><div class="container"><a href="index.html" class="logo">رحال</a><button class="menu-toggle" aria-label="القائمة">☰</button>
+<header class="navbar"><div class="container"><a href="index.html" class="logo"><img src="images/rihal-logo-dark.png" alt="رحال" height="56"></a><button class="menu-toggle" aria-label="القائمة">☰</button>
 <ul class="nav-links"><li><a href="index.html">الرئيسية</a></li><li><a href="trips.html">الرحلات</a></li><li><a href="about.html">من نحن</a></li><li><a href="faq.html">الأسئلة الشائعة</a></li><li><a href="contact.html">تواصل معنا</a></li><li><a href="policies.html">السياسات</a></li></ul>
 <div class="nav-actions"><a href="#" class="btn ghost" data-auth="login">تسجيل الدخول</a><a href="#" class="btn" data-auth="register">إنشاء حساب</a><a href="checkout.html" class="btn ghost cart-btn">السلة<span class="cart-count">0</span></a></div></div></header>
-<div class="trust"><div class="container"><span>السجل التجاري: 0000000000 (افتراضي)</span><span>الرقم الضريبي: 300000000000003 (افتراضي)</span><span>ترخيص وزارة السياحة: غير حقيقي، للمشروع التعليمي</span><span>موثق في المركز السعودي للأعمال (افتراضي)</span></div></div>
+
 <main><section id="cartSection"><div class="container"><h1 class="section-title">السلة والدفع</h1><div class="card"><div id="cartBox"></div><div class="totals" id="totals"></div></div>
 <form class="form card pay" id="checkout" style="margin-top:1rem"><h3>طريقة الدفع (محاكاة)</h3><label><input type="radio" name="pay" value="مدى" checked> مدى</label><label><input type="radio" name="pay" value="Apple Pay"> Apple Pay</label><label><input type="radio" name="pay" value="STC Pay"> STC Pay</label><label><input type="radio" name="pay" value="بطاقة ائتمانية"> بطاقة ائتمانية</label>
 <label><input type="checkbox" id="agree"> أوافق على <a href="policies.html#terms"><u>الشروط</u></a> و<a href="policies.html#refund"><u>الاسترجاع</u></a> و<a href="policies.html#privacy"><u>الخصوصية</u></a></label><div class="msg" id="payMsg"></div><p style="margin-top:1rem"><button class="btn" type="submit">تأكيد الحجز</button></p></form></div></section></main>
@@ -15,7 +15,7 @@
 <div><h3>روابط</h3><a href="trips.html">الرحلات</a><a href="faq.html">الأسئلة الشائعة</a><a href="contact.html">تواصل معنا</a></div>
 <div><h3>السياسات</h3><a href="policies.html#privacy">سياسة الخصوصية</a><a href="policies.html#refund">الاستبدال والاسترجاع</a><a href="policies.html#terms">الشروط والأحكام</a><a href="policies.html#complaints">معالجة الشكاوى</a></div>
 <div><h3>بيانات المتجر</h3><p>المملكة العربية السعودية، الرياض (عنوان افتراضي)<br>info@rihal.example<br>920000000 (افتراضي)</p></div>
-<div class="legal">© 2026 رحال. مشروع أكاديمي لمقرر الأعمال الإلكترونية: جميع الأسعار والبيانات والتراخيص افتراضية، ولا يتم أي دفع حقيقي. الأسعار قبل ضريبة القيمة المضافة (15%).</div></div></footer>
+<div class="legal"><p class="biz">السجل التجاري: 0000000000 (افتراضي) | الرقم الضريبي: 300000000000003 (افتراضي) | ترخيص وزارة السياحة: غير حقيقي، للمشروع التعليمي | موثق في المركز السعودي للأعمال (افتراضي)</p>© 2026 رحال. مشروع أكاديمي لمقرر الأعمال الإلكترونية: جميع الأسعار والبيانات والتراخيص افتراضية، ولا يتم أي دفع حقيقي. الأسعار قبل ضريبة القيمة المضافة (15%).</div></div></footer>
 <button class="btn bot-fab" id="botFab">مساعد رحال 💬</button>
 <div class="bot" id="bot"><header>مساعد رحال الذكي</header><div class="log" id="botLog"></div><form id="botForm"><input id="botIn" placeholder="اكتب سؤالك" aria-label="سؤالك"><button class="btn">إرسال</button></form></div>
 <div class="modal" id="authModal"><div class="box"><h2 id="authTitle">تسجيل الدخول</h2><form class="form" id="authForm">
